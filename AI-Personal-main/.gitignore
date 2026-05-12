@@ -1,0 +1,29 @@
+# Node dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build folders
+build/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+*.log
+*.err.log
+*.out.log
+run_*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
